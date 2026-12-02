@@ -1,0 +1,7 @@
+/artifacts/
+/manuals/
+/assets/*.webp
+/IDEA.md
+/.codex/
+/.codex-context/
+/.env*
