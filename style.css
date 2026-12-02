@@ -144,7 +144,8 @@ dialog::backdrop { background: #21171ce8 }
   .hero { grid-template-columns: 1fr; padding-block: 25px 20px; gap: 16px }
   .hero h1 { margin-bottom: 13px }
   .intro { max-width: 100% }
-  .actions { margin-top: 12px }
+  .actions { margin-top: 12px; gap: 8px }
+  .hero .button { padding-inline: 12px; gap: 6px; font-size: .9rem }
   .hero-photo img { aspect-ratio: 1.6 }
   .hero-photo figcaption { padding: 7px 10px }
   .facts { grid-template-columns: 1fr 1fr; gap: 13px 10px; padding-block: 13px }
@@ -192,6 +193,5 @@ dialog::backdrop { background: #21171ce8 }
   .garage { padding-block: 24px 40px }
   .garage-hero, .garage-topic { grid-template-columns: 1fr }
   .garage-hero { gap: 15px; padding-block: 0 24px }
-  .garage-hero .actions { gap: 4px }
   .garage-topic { padding-block: 24px }
 }
